@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcos Soares | Assessor Político</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --gold: #d4af62;
+    --dark: #090909;
+    --card: #151515;
+}
+
+body {
+    background: var(--dark);
+    color: white;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #101010;
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span, .destaque {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(circle at 80% 40%, #d4af6220, transparent 40%);
+}
+
+.etiqueta {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: 1.1;
+}
+
+.hero p {
+    max-width: 580px;
+    color: #aaa;
+    line-height: 1.9;
+    margin-top: 25px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 15px 25px;
+    margin-top: 30px;
+    background: var(--gold);
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: .3s;
+    width: fit-content;
+}
+
+.botao:hover {
+    transform: translateY(-4px);
+    background: #f0d797;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.titulo {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+.texto {
+    color: #aaa;
+    line-height: 2;
+    max-width: 800px;
+}
+
+.sobre {
+    background: #111;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: var(--card);
+    padding: 30px;
+    border: 1px solid #292929;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.card small {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+.card h3 {
+    margin: 20px 0 12px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.valores {
+    background: #111;
+}
+
+.contato {
+    text-align: center;
+    background: radial-gradient(circle, #d4af621c, transparent 65%);
+}
+
+.contato p {
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #292929;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MARCOS SOARES<span>.</span></div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#atuacao">Atuação</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div class="etiqueta">PORTFÓLIO</div>
+
+    <h1>
+        Marcos<br>
+        <span class="destaque">Soares.</span>
+    </h1>
+
+    <p>
+        Assessor Político | Pascom | Articulação Institucional.
+        Compromisso com o diálogo, a responsabilidade
+        e o desenvolvimento profissional.
+    </p>
+
+    <a href="#sobre" class="botao">CONHEÇA MINHA HISTÓRIA →</a>
+</section>
+
+<section class="sobre" id="sobre">
+    <h2 class="titulo">Sobre <span class="destaque">mim.</span></h2>
+
+    <p class="texto">
+        Meu nome é Marcos Soares e sou assessor político,fotógrafo,videomaker.
+        Tenho interesse e , articulação institucional,
+        organização e acompanhamento de atividades políticas.
+
+        Acredito no diálogo, na responsabilidade, na transparência
+        e no compromisso com a sociedade. Busco sempre ampliar
+        meus conhecimentos e desenvolver novas habilidades.
+    </p>
+</section>
+
+<section id="atuacao">
+    <h2 class="titulo">Minha <span class="destaque">atuação.</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <small>01 / POLÍTICA</small>
+            <h3>Assessoria Política</h3>
+            <p>Acompanhamento e organização de atividades políticas e institucionais.</p>
+        </div>
+
+        <div class="card">
+            <small>02 / COMUNICAÇÃO</small>
+            <h3>Comunicação</h3>
+            <p>Comunicação institucional, divulgação de informações e relacionamento com o público.</p>
+        </div>
+
+        <div class="card">
+            <small>03 / ARTICULAÇÃO</small>
+            <h3>Videomaker</h3>
+            <p>Diálogo, construção de relacionamentos e articulação institucional.</p>
+        </div>
+
+        <div class="card">
+            <small>04 / TECNOLOGIA</small>
+            <h3>Fotografo</h3>
+            <p>Interesse em tecnologia, ferramentas digitais e soluções criativas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="valores" id="projetos">
+    <h2 class="titulo">Meus <span class="destaque">projetos.</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <small>PROJETO 01</small>
+            <h3>Comunicação Institucional</h3>
+            <p>Espaço para apresentar suas experiências e trabalhos de comunicação.</p>
+        </div>
+
+        <div class="card">
+            <small>PROJETO 02</small>
+            <h3>Atuação Política</h3>
+            <p>Espaço para apresentar suas atividades e experiências profissionais.</p>
+        </div>
+
+        <div class="card">
+            <small>PROJETO 03</small>
+            <h3>Projetos Digitais</h3>
+            <p>Espaço para apresentar seus projetos e iniciativas digitais.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contato" id="contato">
+    <h2 class="titulo">Vamos <span class="destaque">conversar?</span></h2>
+
+    <p>
+        Estou aberto a novas conexões profissionais,
+        parcerias e oportunidades.
+    </p>
+
+    <a href="mailto:seuemail@gmail.com" class="botao">
+        ENTRE EM CONTATO →
+    </a>
+</section>
+
+</main>
+
+<footer>
+    © 2026 Marcos Soares. Todos os direitos reservados.
+    <br>
+    Assessor Político | Portfólio Profissional
+</footer>
+
+</body>
+</html>
